@@ -10,7 +10,7 @@ La pareja está compuesta por:<br>
 El contenido del Parcial 1 incuye:
 
 * Descripción breve de aplicaciones
-  * Todoist (web)
+  * [Todoist (web)](https://github.com/davidtafur24/Parcial1/wiki/Todoist)
   * RedReader (móvil)
 
 * Estrategia de pruebas
