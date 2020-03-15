@@ -2,3 +2,4 @@ Dado que son aplicaciones distintas y tienen objetivo diferente, se presenta cad
 
 * Estrategia Todo-ist
 * Estrategia RedReader
+* [Estrategia RedReader](https://github.com/davidtafur24/Parcial1/wiki/Estrategia-RedReader)
