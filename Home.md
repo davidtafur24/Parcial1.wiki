@@ -11,7 +11,7 @@ El contenido del Parcial 1 incuye:
 
 * Descripción breve de aplicaciones
   * [Todoist (web)](https://github.com/davidtafur24/Parcial1/wiki/Todoist)
-  * RedReader (móvil)
+  * [RedReader](https://github.com/davidtafur24/Parcial1/wiki/RedReader) (móvil)
 
 * [Estrategia de pruebas](https://github.com/davidtafur24/Parcial1/wiki/Estrategias-de-pruebas)
 
