@@ -13,7 +13,7 @@ El contenido del Parcial 1 incuye:
   * [Todoist (web)](https://github.com/davidtafur24/Parcial1/wiki/Todoist)
   * RedReader (móvil)
 
-* Estrategia de pruebas
+* [Estrategia de pruebas](https://github.com/davidtafur24/Parcial1/wiki/Estrategias-de-pruebas)
 
 * Pruebas exploratorias
 
