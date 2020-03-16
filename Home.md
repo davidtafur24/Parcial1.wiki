@@ -17,7 +17,7 @@ El contenido del Parcial 1 incuye:
 
 * [Pruebas exploratorias](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-Exploratorias)
 
-* Pruebas web
+* [Pruebas Web](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-WEB)
 
 * Pruebas móvil
 
