@@ -16,5 +16,5 @@ La aplicación móvil a probar será:
 * [RedReader](https://github.com/davidtafur24/Parcial1/wiki/RedReader)
 # Pruebas
 Se realizarán dos [Pruebas](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-M%C3%B3viles) para encontrar los cambios introducidos:
-* Monkey Test con ayuda del emulador de Android Studio
-* Visual Regression Test con la ayuda del [demo](https://rsmbl.github.io/Resemble.js/) de la aplicación [Resemble.js](https://github.com/rsmbl)
+* Monkey Test con ayuda del emulador de Android Studio, que permitirá realizar secuencias de eventos aleatorios y que se pueden repetir gracias al uso de semillas.
+* Visual Regression Test con la ayuda del [demo](https://rsmbl.github.io/Resemble.js/) de la aplicación [Resemble.js](https://github.com/rsmbl) la cual permitirá comparar imágenes de la aplicación a probar
