@@ -27,3 +27,13 @@ Según estas consideraciones el tipo de pruebas implementados fueron:
 - E2E testing
 - BDT testing
 
+* E2E: Para las pruebas E2E se recorrió la aplicación, teniendo en cuenta sus funcionalidades principales. Entre estas se visitaron las pestañas de bandeja, actividades para el día, actividades para los próximos 7 días, etiquetas, filtros, 
+ rendimiento y ajustes. Debido a que el presupuesto de horas hombre son limitadas no se entró en detalle en ninguna de las funcionalidades en esta prueba. La evaluación de las funcionalidades se reservo para las pruebas BDT. El desarrollo de estas pruebas se hizo utilizando las herramientas:
+
+  * Cypress
+  * Puppeteer (Headful y headless)
+  * Playwright* (Headful y Headless)
+
+* Con el fin de verificar el funcionamiento de la aplicación, no solo en diferentes dispositivos pero en diferentes browsers, Playwright se despliega en Mozilla Firefox.
+
+* BDT: Las pruebas BDT se enfocaron en evaluar las funcionalidades principales de la aplicación. Desde el ingreso hasta la creación de tareas y proyectos, este tipo de pruebas analizó el uso de diferentes partes de la aplicación. En total se evaluaron 8 funcionalidades de la aplicación utilizando la herramienta "Cucumber". 
