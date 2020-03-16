@@ -21,4 +21,4 @@ El contenido del Parcial 1 incuye:
 
 * Pruebas móvil
 
-* Resultados
+* [Resultados](https://github.com/davidtafur24/Parcial1/wiki/Resultados)
