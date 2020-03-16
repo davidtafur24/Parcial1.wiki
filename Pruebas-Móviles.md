@@ -14,3 +14,7 @@ Para el caso de las pruebas Monkey, se contaba con varios archivos *.bat (Inclui
 * monkeyRedHeaderModificado.bat:  Realiza el Monkey sobre la aplicación **modificada**
 
 # Visual Regression testing
+
+Para la comparación de imágenes, se tomaban capturas de pantalla y se usaba el [demo](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/resembleDemo.png) de resemble.js de manera manual.
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/resembleDemo.png)
