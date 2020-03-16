@@ -2,9 +2,9 @@ A continuación, se presentan los 10 cambios encontrados en la aplicación. De l
 
 # Cambio 1
 *  Al iniciar la aplicación por primera vez, se puede observar que el mensaje inicial cambia:
-  * Limpia: You are not currently logged in. You can access the account list by selecting **Accounts** from the menu
+  * * Limpia: You are not currently logged in. You can access the account list by selecting **Accounts** from the menu
 
-  * Modificado: You are not currently logged in. You can access the account list by selecting **MISO4208** from the menu
+  * * Modificado: You are not currently logged in. You can access the account list by selecting **MISO4208** from the menu
 
 # Cambio 2 y 3
 
