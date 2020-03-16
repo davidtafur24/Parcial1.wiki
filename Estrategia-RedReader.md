@@ -14,4 +14,7 @@ En la estrategia de pruebas de nuestra solución del parcial se especificará:
 # Aplicaciones
 La aplicación móvil a probar será:
 * [RedReader](https://f-droid.org/en/packages/org.quantumbadger.redreader/)
-# Pruebas (Nivel y Tipo)
+# Pruebas
+Se realizarán dos pruebas para encontrar los cambios introducidos:
+* Monkey Test con ayuda del emulador de Android Studio
+* Visual Regression Test con la ayuda del [demo](https://rsmbl.github.io/Resemble.js/) de la aplicación [Resemble.js](https://github.com/rsmbl)
