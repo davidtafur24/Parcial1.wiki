@@ -13,8 +13,8 @@ En la estrategia de pruebas de nuestra solución del parcial se especificará:
   * Se cuenta con 8 días (Desde la publicación del examen hasta la entrega del mismo)
 # Aplicaciones
 La aplicación móvil a probar será:
-* [RedReader](https://f-droid.org/en/packages/org.quantumbadger.redreader/)
+* [RedReader](https://github.com/davidtafur24/Parcial1/wiki/RedReader)
 # Pruebas
-Se realizarán dos pruebas para encontrar los cambios introducidos:
+Se realizarán dos [Pruebas](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-M%C3%B3viles) para encontrar los cambios introducidos:
 * Monkey Test con ayuda del emulador de Android Studio
 * Visual Regression Test con la ayuda del [demo](https://rsmbl.github.io/Resemble.js/) de la aplicación [Resemble.js](https://github.com/rsmbl)
