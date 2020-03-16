@@ -1,5 +1,5 @@
 # Monkey testing
-Para el caso de las pruebas Monkey, se contaba con varios archivos *.bat (Incluido en la [carpeta](https://github.com/davidtafur24/Parcial1/tree/master/Moviles) del repositorio) :
+Para el caso de las pruebas Monkey, se contaba con varios archivos *.bat (Incluido en la [carpeta](https://github.com/davidtafur24/Parcial1/tree/master/Moviles) del repositorio). Esto permitía ver comportamientos diferentes en las aplicaciones que posiblemente era el resultado de un cambio insertado.
 
 * openEmulator.bat: Permite abrir un emulador para correr la aplicación **limpia**. Como se puede observar en código y en las siguientes imágenes, se realizaba un cold boot y wipe data antes de cada test. Lo anterior con el fin de siempre empezar en el mismo estado del emulador.
 * openEmulatorTwo.bat: Permite abrir un emulador para correr la aplicación **modificada**. Como se puede observar en código y en las siguientes imágenes, se realizaba un cold boot y wipe data antes de cada test. Lo anterior con el fin de siempre empezar en el mismo estado del emulador.
