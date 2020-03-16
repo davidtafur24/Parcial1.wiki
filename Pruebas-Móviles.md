@@ -18,3 +18,12 @@ Para el caso de las pruebas Monkey, se contaba con varios archivos *.bat (Inclui
 Para la comparación de imágenes, se tomaban capturas de pantalla y se usaba el [demo](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/resembleDemo.png) de resemble.js de manera manual.
 
 ![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/resembleDemo.png)
+
+Por ejemplo, para confirmar tres de los cambios, a continuación se muestra el resultado de tres comparaciones:
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/vrt.png)
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/vrt2.png)
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/vrt3.png)
+
