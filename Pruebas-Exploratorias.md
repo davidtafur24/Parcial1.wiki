@@ -36,3 +36,26 @@ Las pruebas exploratorias de Todoist se enfocaron en hacer una revisión superfi
 
 
 # RedReader
+
+Las pruebas exploratorias de RedReader se enfocaron en hacer una revisión superficial del GUI de la aplicación. A continuación se pueden observar:
+
+* HOME
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/homerr.png)
+
+* MENÚ DE CUENTAS
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/accountsrr.png)
+
+* LISTA DE ARTÍCULOS
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/listArticlesrr.png)
+
+* LEER ARTÍCULO
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/readArticlerr.png)
+
+* LOGIN 
+
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/Loginrr.png)
+
