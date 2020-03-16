@@ -3,6 +3,7 @@
 Las pruebas exploratorias de Todoist se enfocaron en hacer una revisión superficial del GUI de la aplicación. A continuación se pueden observar:
 
 * LOGIN
+
 ![Login](https://github.com/davidtafur24/Parcial1/blob/master/pruebasExp/web/Login.png)
 
 * HOY
@@ -24,6 +25,7 @@ Las pruebas exploratorias de Todoist se enfocaron en hacer una revisión superfi
 ![Filtros](https://github.com/davidtafur24/Parcial1/blob/master/pruebasExp/web/filtros.png)
 
 * AJUSTES
+
 ![Ajustes](https://github.com/davidtafur24/Parcial1/blob/master/pruebasExp/web/ajustes.png)
 
 
