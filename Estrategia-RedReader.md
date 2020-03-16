@@ -8,9 +8,9 @@ En la estrategia de pruebas de nuestra solución del parcial se especificará:
 * Encontrar diez cambios realizados en la aplicación. 
 # Presupuesto
 * Hombre
-** Se cuenta con 16 horas
+* *  Se cuenta con 16 horas
 * Máquina
-** Se cuenta con 8 días (Desde la publicación del examen hasta la entrega del mismo)
+* * Se cuenta con 8 días (Desde la publicación del examen hasta la entrega del mismo)
 # Aplicaciones
 La aplicación móvil a probar será:
 * [RedReader](https://f-droid.org/en/packages/org.quantumbadger.redreader/)
