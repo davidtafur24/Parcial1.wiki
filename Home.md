@@ -15,7 +15,7 @@ El contenido del Parcial 1 incuye:
 
 * [Estrategia de pruebas](https://github.com/davidtafur24/Parcial1/wiki/Estrategias-de-pruebas)
 
-* Pruebas exploratorias
+* [Pruebas exploratorias](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-Exploratorias)
 
 * Pruebas web
 
