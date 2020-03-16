@@ -4,7 +4,11 @@ Todoist es una aplicación para registrar y tener rastro de tareas pendientes, d
 
 # Arquitectura 
 
+La arquitectura de la aplicación es la de una aplicación web genérica basada en almacenamiento en la nube:
 
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/webapp_architecture.png)
+
+La persona interactúa con el front-end de la aplicación, dependiendo del dispositivo, mientras la información y la aplicación (el back-end) son independientes. 
 
 # Funcionalidades principales
 
