@@ -19,6 +19,6 @@ El contenido del Parcial 1 incuye:
 
 * [Pruebas Web](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-WEB)
 
-* Pruebas móvil
+* [Pruebas móvil](https://github.com/davidtafur24/Parcial1/wiki/Pruebas-M%C3%B3viles)
 
 * [Resultados](https://github.com/davidtafur24/Parcial1/wiki/Resultados)
