@@ -1,5 +1,7 @@
 # Descripción General
 
+![](https://github.com/davidtafur24/Parcial1/blob/master/Im%C3%A1genes/unnamed.png)
+
 Todoist es una aplicación para registrar y tener rastro de tareas pendientes, disponible para todo tipo de dispositivo, que permite organizar y analizar actividades personales. Su funcionamiento está basado en almacenamiento en la nube por lo que la información de la aplicación se puede sincronizar a través de diferentes dispositivos y sin conexión a internet. 
 
 # Arquitectura 
