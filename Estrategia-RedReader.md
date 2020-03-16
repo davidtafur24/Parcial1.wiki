@@ -1,9 +1,17 @@
 # Introducción
-
+En la estrategia de pruebas de nuestra solución del parcial se especificará:
+* El objetivo de las pruebas. 
+* El presupuesto que se destinará al desarrollo del parcial (Incluyendo ambas aplicaciones). 
+* Descripción general de la aplicación a probar, sus funcionalidades y su arquitectura.
+* El nivel de detalle y los tipos de estas pruebas.
 # Objetivos
-
+* Encontrar diez cambios realizados en la aplicación. 
 # Presupuesto
-
+* Hombre
+** Se cuenta con 16 horas
+* Máquina
+** Se cuenta con 8 días (Desde la publicación del examen hasta la entrega del mismo)
 # Aplicaciones
-
+La aplicación móvil a probar será:
+* [RedReader](https://f-droid.org/en/packages/org.quantumbadger.redreader/)
 # Pruebas (Nivel y Tipo)
